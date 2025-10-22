@@ -1,0 +1,42 @@
+{
+  "KN001": {
+    "title": "Titanik",
+    "year": "1997",
+    "genre": "Drama, Romantika",
+    "description": "Kemada sodir bo'lgan sevgi va fojia haqida",
+    "file_id": null,
+    "file_url": null
+  },
+  "KN002": {
+    "title": "Avatar",
+    "year": "2009",
+    "genre": "Fantastika, Sarguzasht",
+    "description": "Pandora sayyorasidagi hayot haqida",
+    "file_id": null,
+    "file_url": null
+  },
+  "KN003": {
+    "title": "Ichkarida",
+    "year": "2017",
+    "genre": "Kriminal",
+    "description": "1-qism",
+    "file_id": "BAACAgIAAxkBAAMXaPhU6_4jRgAB5hxAKiODjQNr3RlMAALcFwACwd6JSvBZQkzylMZNNgQ",
+    "file_url": null
+  },
+  "KN004": {
+    "title": "Ichkarida",
+    "year": "2017",
+    "genre": "Kriminal",
+    "description": "2-qism",
+    "file_id": "BAACAgIAAxkBAAMuaPhWR8E-dOBIIBsmY0CFWt8gTdEAAhoVAALo34FKLN-OViVehfI2BA",
+    "file_url": null
+  },
+  "KN005": {
+    "title": "Ichkarida",
+    "year": "2017",
+    "genre": "Kriminal",
+    "description": "3-qism",
+    "file_id": "BAACAgIAAxkBAAM7aPhWyxVJrXWTSF2VfDvY1h2QGAUAAoMcAAJRboFKihjzz3oyVg82BA",
+    "file_url": null
+  }
+}
